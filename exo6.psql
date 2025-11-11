@@ -1,0 +1,5 @@
+SELECT e.id, e.last_name AS nom, e.first_name AS prenom, t.name AS nom_equipe
+FROM Employe e
+JOIN Equipe t ON t.id = e.team_id
+JOIN Conge c ON c.employee_id = e.id
+WHERE c.sta rt_date <= '2025-11-11' AND c.end_date >= '2025-11-11'
